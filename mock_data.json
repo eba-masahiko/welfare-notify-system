@@ -1,0 +1,26 @@
+[
+  {
+    "id": "001",
+    "name": "山田太郎",
+    "eligible": true,
+    "eligible_type": "生活保護"
+  },
+  {
+    "id": "002",
+    "name": "佐藤花子",
+    "eligible": true,
+    "eligible_type": "障害年金"
+  },
+  {
+    "id": "003",
+    "name": "高橋健一",
+    "eligible": true,
+    "eligible_type": "犯罪被害者支援給付金"
+  },
+  {
+    "id": "004",
+    "name": "田中実",
+    "eligible": false,
+    "eligible_type": null
+  }
+]
